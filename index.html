@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Автомобили</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class=" font-serif text-black">
+
+<header class="bg-sky-400 text-white px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+    <h1 class=" font-bold">Автомобили: от Ford Model T до электромобилей</h1>
+    <form class="flex gap-2" action="#" method="get">
+        <input class=" px-2 py-1 text-black rounded border border-white" type="search" name="q"
+               placeholder="Поиск по сайту" aria-label="Поиск по сайту">
+        <button class=" px-3 py-1 text-sm rounded bg-blue-800 hover:bg-blue-900" type="submit">Найти</button>
+    </form>
+</header>
+
+<nav class="flex flex-wrap items-center justify-end px-4 py-1 ">
+    <input type="checkbox" id="menu-toggle" class=" peer hidden">
+
+    <label for="menu-toggle" class="md:hidden block cursor-pointer p-2 text-gray-600 hover:text-gray-900 border border-gray-300 rounded">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+    </label>
+
+    <ul class="hidden peer-checked:flex md:flex w-full md:w-auto flex-col md:flex-row md:items-center md:gap-2 mt-2 md:mt-0 list-none p-0 m-0">
+        <li >
+            <a class=" block px-4 py-2 rounded-t-xl bg-blue-800 text-white" href="index.html">Главная</a>
+        </li>
+        <li >
+            <a class=" block px-4 py-2 hover:bg-gray-100" href="car.html">Porsche 911</a>
+        </li>
+        <li >
+            <a class="block px-4 py-2 hover:bg-gray-100" href="table.html">Список автомобилей</a>
+        </li>
+        <li>
+            <a class=" block px-4 py-2 hover:bg-gray-100" href="#about">О сайте</a>
+        </li>
+    </ul>
+</nav>
+
+<main class="mx-auto w-full max-w-[1720px] px-4 md:px-5 lg:px-0">
+
+    <section class=" grid grid-cols-1 md:grid-cols-3 mt-4">
+        <div class=" grid grid-cols-2 md:grid-cols-1 md:grid-rows-2">
+            <a class=" block h-32 md:h-[120px] bg-cyan-300" href="car.html">
+                <img class=" w-full h-full object-cover" src="images/porsche-911.jpg" alt="Porsche 911">
+            </a>
+            <img class=" w-full h-32 md:h-[120px] object-cover bg-slate-300" src="images/bugatti-chiron.jpg" alt="Bugatti Chiron">
+        </div>
+        <div class=" grid grid-cols-2 md:col-span-2">
+            <img class=" col-span-2 w-full h-40 md:h-[180px] object-cover bg-blue-200" src="images/ford-mustang.jpg" alt="Ford Mustang">
+            <img class=" w-full h-24 md:h-[60px] object-cover bg-pink-300" src="images/tesla-model-s.jpg" alt="Tesla Model S">
+            <img class=" w-full h-24 md:h-[60px] object-cover bg-orange-200" src="images/lada-niva.jpg" alt="Lada Niva">
+        </div>
+    </section>
+
+    <section class=" grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 mt-3 text-center">
+        <article class=" flex flex-col items-center">
+            <img class=" w-20 h-20 rounded-full object-cover" src="images/ford-model-t.jpg" alt="Ford Model T">
+            <h2 class=" text-sm font-bold">Ford Model T</h2>
+            <p class=" text-sm">Первый массовый автомобиль <a class="preview__link underline" href="table.html">…</a></p>
+        </article>
+        <article class=" flex flex-col items-center">
+            <img class=" w-20 h-20 rounded-full object-cover" src="images/ferrari-f40.jpg" alt="Ferrari F40">
+            <h2 class=" text-sm font-bold">Ferrari F40</h2>
+            <p class=" text-sm">Суперкар 1987 года <a class="preview__link underline" href="table.html">…</a></p>
+        </article>
+        <article class=" flex flex-col items-center">
+            <img class=" w-20 h-20 rounded-full object-cover" src="images/toyota-supra.jpg" alt="Toyota Supra">
+            <h2 class=" text-sm font-bold">Toyota Supra</h2>
+            <p class=" text-sm">Купе с 1978 года <a class="preview__link underline" href="table.html">…</a></p>
+        </article>
+        <article class=" flex flex-col items-center">
+            <img class=" w-20 h-20 rounded-full object-cover" src="images/lamborghini-aventador.jpg" alt="Lamborghini Aventador">
+            <h2 class=" text-sm font-bold">Lamborghini Aventador</h2>
+            <p class=" text-sm">Атмосферный V12 <a class="preview__link underline" href="table.html">…</a></p>
+        </article>
+        <article class=" flex flex-col items-center col-span-2 sm:col-span-1">
+            <img class=" w-20 h-20 rounded-full object-cover" src="images/nissan-gt-r.jpg" alt="Nissan GT-R">
+            <h2 class=" text-sm font-bold">Nissan GT-R</h2>
+            <p class=" text-sm">Полный привод, 480 л.с. <a class="preview__link underline" href="table.html">…</a></p>
+        </article>
+    </section>
+
+    <section class=" grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-12 mt-3 mb-6">
+
+        <div class=" flex flex-col gap-2 md:order-1">
+            <article class="flex flex-col sm:flex-row   gap-4 p-2.5 border border-gray-500">
+                <img class="w-full sm:w-28 sm:h-28  object-cover shrink-0" src="images/mclaren-720s.jpg" alt="McLaren 720S">
+                <div class=" flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-base font-bold">McLaren 720S</h2>
+                        <p class=" text-sm">Карбоновый монокок, 720 л.с.</p>
+                    </div>
+                    <a class=" self-start px-2 text-xs text-white bg-blue-500 hover:bg-blue-600 rounded border-2 border-blue-900" href="table.html">Подробнее»</a>
+                </div>
+            </article>
+            <article class=" flex flex-col sm:flex-row  gap-4 p-2.5 border border-gray-500">
+                <img class="w-full sm:w-28 sm:h-28 object-cover shrink-0" src="images/lexus-lfa.jpg" alt="Lexus LFA">
+                <div class=" flex flex-col justify-between">
+                    <div>
+                        <h2 class=" text-base font-bold">Lexus LFA</h2>
+                        <p class=" text-sm">Тираж 500 экземпляров, V10.</p>
+                    </div>
+                    <a class=" self-start px-2 text-xs text-white bg-blue-500 hover:bg-blue-600 rounded border-2 border-blue-900" href="table.html">Подробнее»</a>
+                </div>
+            </article>
+        </div>
+
+        <article class=" flex flex-col md:col-span-2 md:order-3 lg:col-span-1 lg:order-2 justify-between" id="about">
+            <h2 class=" text-base font-bold text-center">Первые автомобили</h2>
+            <p class=" mt-3 text-sm">Первым автомобилем с бензиновым двигателем считается Benz Patent-Motorwagen, запатентованный Карлом Бенцем в 1886 году.</p>
+            <p class=" mt-2 text-sm">В 1908 году появился Ford Model T, а с 1913 года его начали собирать на конвейере. Это сделало автомобиль доступным для миллионов людей.</p>
+            <h3 class=" mt-3 text-sm font-bold">Электромобили</h3>
+            <p class=" mt-1 text-sm">Tesla Model S Plaid развивает около 1020 л.с., а Porsche Taycan Turbo S около 761 л.с. Часть моделей выпускается как гибриды: BMW i8 и Volvo XC90 T8.</p>
+            <a class=" self-end mt-3 px-2 text-xs text-white bg-blue-500 hover:bg-blue-600 rounded border-2 border-blue-900" href="table.html">Подробнее»</a>
+        </article>
+
+        <div class=" flex flex-col gap-2 md:order-2 lg:order-3">
+            <article class="  flex flex-col  sm:flex-row-reverse gap-4 p-2.5 border border-gray-500 text-right">
+                <img class="w-full  sm:w-28 sm:h-28 object-cover shrink-0" src="images/audi-quattro.jpg" alt="Audi Quattro">
+                <div class=" flex flex-col items-end justify-between">
+                    <div>
+                        <h2 class=" text-base font-bold">Audi Quattro</h2>
+                        <p class=" text-sm">Постоянный полный привод.</p>
+                    </div>
+                    <a class=" px-2 text-xs text-white bg-blue-500 hover:bg-blue-600 rounded border-2 border-blue-900" href="table.html">Подробнее»</a>
+                </div>
+            </article>
+            <article class="  flex flex-col sm:flex-row-reverse gap-4 p-2.5 border border-gray-500 text-right">
+                <img class="w-full  sm:w-28 sm:h-28  object-cover shrink-0" src="images/mazda-mx-5.jpg" alt="Mazda MX-5">
+                <div class=" flex flex-col items-end justify-between">
+                    <div>
+                        <h2 class=" text-base font-bold">Mazda MX-5</h2>
+                        <p class=" text-sm">Самый массовый родстер.</p>
+                    </div>
+                    <a class=" px-2 text-xs text-white bg-blue-500 hover:bg-blue-600 rounded border-2 border-blue-900" href="table.html">Подробнее»</a>
+                </div>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer class="footer bg-sky-400 text-white text-center text-sm py-3">
+    Б9124-09.03.04(2), Абурао М. С.
+</footer>
+
+</body>
+</html>
